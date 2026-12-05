@@ -11,6 +11,13 @@
 <div class="tsd-panel tsd-typography"><h1 align="center">
   use-react-intl-formatters
 </h1>
+<div class="tsd-alert tsd-alert-warning"><div class="tsd-alert-title"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><use href="assets/icons.svg#icon-alertWarning"></use></svg><span>Warning</span></div><p>
+<strong>Deprecated.</strong> react-intl 12 types the values of <code>formatMessage</code> from the message descriptor, which these hooks would hide behind their own looser signatures, and react-intl already caches its formatters. Use <code>useIntl()</code> from react-intl directly:</p>
+<pre><code class="ts"><span class="hl-0">const</span><span class="hl-1"> </span><span class="hl-2">intl</span><span class="hl-1"> = </span><span class="hl-3">useIntl</span><span class="hl-1">();</span><br/><span class="hl-4">intl</span><span class="hl-1">.</span><span class="hl-3">formatMessage</span><span class="hl-1">(</span><span class="hl-4">descriptor</span><span class="hl-1">, </span><span class="hl-4">values</span><span class="hl-1">); </span><span class="hl-5">// was useFormattedMessage(descriptor, values)</span><br/><span class="hl-4">intl</span><span class="hl-1">.</span><span class="hl-3">formatDate</span><span class="hl-1">(</span><span class="hl-4">value</span><span class="hl-1">, { </span><span class="hl-4">format</span><span class="hl-1">, </span><span class="hl-4">timeZone</span><span class="hl-1"> }); </span><span class="hl-5">// was useFormattedDate(value, { format, timeZone })</span><br/><span class="hl-4">intl</span><span class="hl-1">.</span><span class="hl-3">formatTime</span><span class="hl-1">(</span><span class="hl-4">value</span><span class="hl-1">, { </span><span class="hl-4">format</span><span class="hl-1">, </span><span class="hl-4">timeZone</span><span class="hl-1"> }); </span><span class="hl-5">// was useFormattedTime(value, { format, timeZone })</span>
+</code><button type="button">Copy</button></pre>
+
+<p>Wrap a call in <code>useMemo</code> only where a render depends on a stable result.</p>
+</div>
 <h3>📦 Packages</h3>
 <p>This repository is a monorepo using workspaces.</p>
 <table>
